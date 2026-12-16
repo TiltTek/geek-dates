@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=2653f481a0dbce7751e71a06c7b314640ab7f1b7d856db0999f2d16325548e9c -->
+<!-- phil-dev source-sha256=22794e26d363af51d41abb56befc79cb88d575f54304d2471c565f8c15e23bbf -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,13 @@ Tous les changements notables de `tilttek/geek-dates` sont consignés dans ce fi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Modifié
 
